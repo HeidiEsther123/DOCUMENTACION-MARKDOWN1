@@ -24,7 +24,7 @@ B = \begin{pmatrix}
 \end{pmatrix}
 $$
 
-C =  
+ 
 $$
 C = \begin{pmatrix}
 6 & 9 \\
@@ -32,7 +32,7 @@ C = \begin{pmatrix}
 \end{pmatrix}
 $$
 
-D =  
+  
 $$
 D = \begin{pmatrix}
 0 & 5 \\
@@ -56,15 +56,20 @@ c & d
 = ad - bc
 $$
 
-1. **Matriz A:**  
+1. **Matriz A:**
+   
    \(5(1) - 2(3) = -1\)
 
-2. **Matriz B:**  
+3. **Matriz B:**
+     
    \((-1)(-8) - 4(2) = 0\)
 
-3. **Matriz C:**  
+5. **Matriz C:**
+   
    \(6(3) - 9(2) = 0\)
 
-4. **Matriz D:**  
+7. **Matriz D:**
+   
    \(0(0) - 5(-5) = 25\)
+
 
