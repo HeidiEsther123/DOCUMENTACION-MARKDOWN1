@@ -10,7 +10,6 @@
 #### Enunciado del Problema  
 Calcula los determinantes de las siguientes matrices:
 
-A =  
 $$
 A = \begin{pmatrix}
 5 & 2 \\
@@ -18,7 +17,6 @@ A = \begin{pmatrix}
 \end{pmatrix}
 $$
 
-B =  
 $$
 B = \begin{pmatrix}
 -1 & 4 \\
@@ -69,3 +67,4 @@ $$
 
 4. **Matriz D:**  
    \(0(0) - 5(-5) = 25\)
+
