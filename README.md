@@ -47,7 +47,9 @@ $$
 - det(D) = **25**
 
 #### Proceso / Procedimiento  
-Para cada matriz 2×2 se usa la fórmula:  
+Para cada matriz 2×2 se usa la fórmula: 
+
+
 $$
 \det\begin{pmatrix}
 a & b \\
@@ -55,6 +57,7 @@ c & d
 \end{pmatrix}
 = ad - bc
 $$
+
 
 1. **Matriz A:**
    
@@ -71,5 +74,6 @@ $$
 7. **Matriz D:**
    
    \(0(0) - 5(-5) = 25\)
+
 
 
